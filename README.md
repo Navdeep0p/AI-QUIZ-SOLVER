@@ -1,7 +1,8 @@
-markdown
 # AI Quiz Solver (Chrome Extension)
 
 A lightweight, non-intrusive Manifest V3 browser extension built for Chromium-based browsers (Chrome, Brave, Edge) that scans, extracts, and solves multiple-choice questions on any webpage using the Google Gemini API.
+
+![AI Quiz Solver Demo](assets/sample.jpg)
 
 ---
 
