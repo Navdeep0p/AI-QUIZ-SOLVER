@@ -25,7 +25,7 @@ ai-quiz-solver/
 ├── content.js         # DOM observer, hotkey listener, and tooltip injector
 ├── .gitignore         # Prevents committing API keys & environment files
 └── README.md          # Project documentation
-
+```
 
 ---
 
