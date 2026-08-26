@@ -1,0 +1,9 @@
+# Local configurations & secrets
+config.js
+.env
+
+# OS / Editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
