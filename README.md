@@ -35,7 +35,7 @@ ai-quiz-solver/
 ### 1. Clone the Repository
 
 ```bash
-git clone [https://github.com/Navdeep0p/AI-QUIZ-SOLVER.git](https://github.com/Navdeep0p/AI-QUIZ-SOLVER.git)
+git clone https://github.com/Navdeep0p/AI-QUIZ-SOLVER.git
 cd AI-QUIZ-SOLVER
 
 ```
@@ -92,8 +92,4 @@ This extension is built for educational and research purposes only. Users are re
 
 ## License
 
-MIT License. Feel free to use, modify, and distribute this project.
-
-```
-
-```
+MIT [LICENSE](LICENSE). Feel free to use, modify, and distribute this project.
